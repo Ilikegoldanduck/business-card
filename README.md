@@ -11,3 +11,6 @@ Screenshots:
     <img width="797" height="487" alt="image" src="https://github.com/user-attachments/assets/858cde19-951b-4a80-b095-aaee11287370" />
   Schematic:
     <img width="895" height="556" alt="image" src="https://github.com/user-attachments/assets/47d46535-eb64-4bab-8168-20cf2c679c5d" />
+
+Price for Ordering: $44.53
+  (Might have gotten it wrong tho)
